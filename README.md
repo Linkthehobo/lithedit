@@ -1,9 +1,9 @@
 # LithEdit
 
-Offline living map editor for FoM:R (Face of Mankind: Fall of the Dominion) on the GPL LithTech Jupiter Ex engine.
+Offline living map editor for FoM:R (Face of Mankind: Fall of the Dominion) on the LithTech Jupiter Ex engine.
 Guides: [user guide](docs/USER_GUIDE.md), [agent guide](docs/AGENT_GUIDE.md).
 
-**Status: maintenance mode.** Bug fixes only. Back up your maps with `tools/backup_maps.ps1`.
+**Status: maintenance mode.** Bug fixes only. Not supported; issues are off. Security reports: see [SECURITY.md](SECURITY.md). Back up your maps with `tools/backup_maps.ps1`.
 
 Engine patches live on branch `lithedit` in `C:\Tools\lithtech\jupiter-src\repo`. No game files in this repo.
 
@@ -11,8 +11,8 @@ Engine patches live on branch `lithedit` in `C:\Tools\lithtech\jupiter-src\repo`
 
 The scripts expect these folders at fixed paths. Nothing here ships game files; bring your own.
 
-- Engine fork: GitHub `Linkthehobo/lithtech-jupiter-lithedit` (private, ask for access), branch `lithedit`,
-  commit `7001429`, checked out at `C:\Tools\lithtech\jupiter-src\repo`.
+- Engine fork: GitHub [`Linkthehobo/lithtech-jupiter-lithedit`](https://github.com/Linkthehobo/lithtech-jupiter-lithedit), branch `lithedit`,
+  commit `adbbe59`, checked out at `C:\Tools\lithtech\jupiter-src\repo`.
 - D3DX: Microsoft.DXSDK.D3DX 9.29.952.8 from NuGet, extracted to `C:\Tools\lithtech\deps\d3dx\pkg`.
 - `.dat` parser (converter only): `leoschur/blender-lithtech-dat-import`, cloned to
   `C:\Tools\lithtech\blender-dat-import\blender-lithtech-dat-import`.
@@ -45,7 +45,7 @@ through real viewer captures when the editor is open. See the [agent guide](docs
 
 The engine checkout is C:\Tools\lithtech\jupiter-src\repo on branch
 lithedit, remote mine (GitHub Linkthehobo/lithtech-jupiter-lithedit).
-The build pins engine commit 7001429. Run tools/build_engine.ps1 using
+The build pins engine commit adbbe59. Run tools/build_engine.ps1 using
 Visual Studio 2022 Build Tools and its bundled CMake, targeting -A Win32.
 
 ## Tests
@@ -159,4 +159,5 @@ The terrain profile leaves the lighting bake to a separate pass. The DAT contain
 
 ## Licence
 
-GPL-2.0-or-later (see LICENSE). Builds on the GPL release of LithTech Jupiter Ex. No game assets are included.
+GPL-2.0-or-later (see LICENSE). Builds on what [jsj2008/lithtech](https://github.com/jsj2008/lithtech) calls the apparent GPL release of
+LithTech Jupiter Ex. No game assets are included.

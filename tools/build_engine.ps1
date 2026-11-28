@@ -2,7 +2,7 @@ param([switch]$Clean)
 
 $ErrorActionPreference = 'Stop'
 $source = 'C:\Tools\lithtech\jupiter-src\repo'
-$pinnedEngine = '7001429'
+$pinnedEngine = 'adbbe59'
 $engineHead = git -C $source rev-parse --short=7 HEAD
 if ($engineHead -ne $pinnedEngine) {
     Write-Warning "Engine HEAD is '$engineHead'; LithEdit pins '$pinnedEngine'."
