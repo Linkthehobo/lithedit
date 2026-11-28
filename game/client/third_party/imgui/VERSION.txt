@@ -1,0 +1,2 @@
+Dear ImGui v1.91.5 (commit f401021), MIT licence (LICENSE.txt).
+Source: https://github.com/ocornut/imgui tag v1.91.5. Core files plus the dx9 and win32 backends, unmodified.

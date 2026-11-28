@@ -1,0 +1,17 @@
+﻿# game data is never committed (FoM:R / ER assets)
+*.dat
+*.dtx
+*.ltb
+*.bmp
+Resources/
+build/
+run/
+.superpowers/
+__pycache__/
+
+# Local DEdit project, staged module, and resource junction.
+dedit_project/
+.venv/
+
+# Private notes (design docs, backlog, lessons): never committed.
+private/

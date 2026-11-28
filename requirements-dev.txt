@@ -1,0 +1,8 @@
+# Test dependencies. Set up with: python -m venv .venv; .venv\Scripts\python -m pip install -r requirements-dev.txt
+pytest==9.2.0
+numpy==2.5.5
+pillow==13.0.0
+
+# Agent MCP server
+mcp==2.3.0
+pywin32==312  # agent live link (named pipe); also pulled in by mcp on Windows

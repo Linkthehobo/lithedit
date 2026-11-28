@@ -1,0 +1,22 @@
+{
+  "GameStartPointGameMasters": {
+    "props": {
+      "Filename": "string",
+      "Name": "string",
+      "Pos": "vector",
+      "RenderGroup": "int",
+      "Rotation": "rotation",
+      "Skin": "string"
+    }
+  },
+  "GameStartPointLEDFDC": {
+    "props": {
+      "Filename": "string",
+      "Name": "string",
+      "Pos": "vector",
+      "RenderGroup": "int",
+      "Rotation": "rotation",
+      "Skin": "string"
+    }
+  }
+}

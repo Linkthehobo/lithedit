@@ -1,0 +1,10 @@
+file(WRITE "${OUTPUT}" "#pragma once\nnamespace editor_fonts {\n")
+foreach(font IN ITEMS Inter-Regular Inter-SemiBold lucide)
+    file(READ "${FONT_DIR}/${font}.ttf" bytes HEX)
+    string(REGEX REPLACE "(..)" "0x\\1," bytes "${bytes}")
+    string(REPLACE "-" "_" symbol "${font}")
+    # Keep generated lines within the compiler's source line limit.
+    string(REGEX REPLACE "(................................................................................)" "\\1\n" bytes "${bytes}")
+    file(APPEND "${OUTPUT}" "inline unsigned char ${symbol}[] = {\n${bytes}};\n")
+endforeach()
+file(APPEND "${OUTPUT}" "}\n")
